@@ -399,7 +399,9 @@ For this assignment, because you do not know better yet, it is OK to have the ch
 
 ## Summary
 
-Your final submission should include (at least) the following classes, with at least the functionality and methods as described above.
+In addition to the `build.xml` file, your final submission should 
+include (at least) the following classes (in the `src` directory), 
+with at least the functionality and methods as described above.
 
 * Point
 * Line
