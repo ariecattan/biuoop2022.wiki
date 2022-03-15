@@ -394,7 +394,7 @@ As before, this program is invoked from the commandline, and each argument is a 
 
 ## A note on checkstyle
 
-For this assignment only, because you do not know better yet, it is OK to have the checkstyle error: 
+For this assignment, because you do not know better yet, it is OK to have the checkstyle error: 
 > Definition of 'equals()' without corresponding definition of 'hashCode()'.
 
 ## Summary
