@@ -21,8 +21,6 @@ It's a good time to apply what we learnt in class about testing your code, the e
 We supply this [build.xml](code/ass3/build.xml) for the assignment.
 
 ## Interfaces
-We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
-
 
 Very briefly, an interface is a contract between a class and a user. 
 
