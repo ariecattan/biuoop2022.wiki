@@ -21,9 +21,6 @@ It's a good time to apply what we learnt in class about testing your code, the e
 We supply this [build.xml](code/ass3/build.xml) for the assignment.
 
 ## Interfaces
-Some of you may start this assignment before learning about interfaces in the lectures or 
-in the tirgul sessions. This is OK. You will start using them here, get used to the syntax, 
-and be less surprised when we encounter them in class later. 
 We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
 
 
