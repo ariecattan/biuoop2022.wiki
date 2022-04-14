@@ -166,7 +166,7 @@ The string representations are as follows:
 * Not(x) = ~(x)
 
 
-You have to use the exact same symbols, since the assignment will be checked with an automatic test as well.
+**You have to use the exact same symbols, since the assignment will be checked with an automatic test as well.**
 
 `Val` should have a constructor accepting a `Boolean`.
 `Var` should have a constructor accepting a `String`.
