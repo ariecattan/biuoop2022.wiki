@@ -1,4 +1,4 @@
-Due Date: 23:59, May 4, 2022.
+Due Date: 23:59, May 8, 2022.
 
 ## Logical Expressions, Nand and Nor Logic and Logical Simplification
 
