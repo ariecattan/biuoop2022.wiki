@@ -1,5 +1,5 @@
 
-Due date: 23.5.2022
+Due date: 23.5.2022 23:59
 
 # Block Removal, Lives and Scores
 
