@@ -1,4 +1,4 @@
-1
+
 ## How should your project look like
 
 You are not required to define and use packages throughout your exercises. However, since your code will get more and more complex, containing few dozens of classes, you may want to organize your classes into packages, as programmers do "in the real world". 
